@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<rect width="1200" height="1500" fill="#EDE7DA"/>
+<g stroke="#CFC7B7" stroke-width="1.5" fill="none">
+<rect x="72" y="72" width="1056" height="1356"/>
+<line x1="72" y1="72" x2="1128" y2="1428"/>
+<line x1="1128" y1="72" x2="72" y2="1428"/>
+</g>
+<path d="M72 66v-22M66 72h-22" stroke="#8C877E" stroke-width="2" fill="none"/><path d="M1128 66v-22M1134 72h22" stroke="#8C877E" stroke-width="2" fill="none"/><path d="M72 1434v22M66 1428h-22" stroke="#8C877E" stroke-width="2" fill="none"/><path d="M1128 1434v22M1134 1428h22" stroke="#8C877E" stroke-width="2" fill="none"/>
+<rect x="194.39999999999998" y="609.6" width="811.2" height="296.4" fill="#EDE7DA"/>
+<text x="600" y="742.2" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="156" letter-spacing="-4.68" fill="#8C877E">YOUR IMAGE</text>
+<text x="600" y="846.72" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="38" letter-spacing="4.56" fill="#8C877E">PLACEHOLDER · 1200 × 1500</text>
+<text x="106" y="1406" font-family="Helvetica, Arial, sans-serif" font-size="30.400000000000002" letter-spacing="3.04" fill="#8C877E" opacity="0.7">REPLACE: images/placeholder.svg</text>
+</svg>
